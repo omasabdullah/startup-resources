@@ -35,6 +35,7 @@ A list of tools for startups. Refer below to what the icons indicate:
 ## Business Tools
 ### Accounting
 * [FreshBooks](https://www.freshbooks.com/)
+* [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 * [Quickbooks](https://quickbooks.intuit.ca/)
 * [Simpletax](https://simpletax.ca/)
 * [Wave Accounting](https://www.waveapps.com/accounting/)
