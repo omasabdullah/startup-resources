@@ -68,6 +68,7 @@ A list of tools for startups. Refer below to what the icons indicate:
 * [Smarsheet] (https://www.smartsheet.com/)
 * [Quip](https://quip.com/)
 * [Waffle](https://waffle.io/):money_with_wings:
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs synced with GitHub, Linear, and Jira.
 
 ### Marketing
 #### Printing
