@@ -35,6 +35,7 @@ A list of tools for startups. Refer below to what the icons indicate:
 ## Business Tools
 ### Accounting
 * [FreshBooks](https://www.freshbooks.com/)
+* [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator
 * [Quickbooks](https://quickbooks.intuit.ca/)
 * [Simpletax](https://simpletax.ca/)
 * [Wave Accounting](https://www.waveapps.com/accounting/)
